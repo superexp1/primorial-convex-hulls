@@ -18,6 +18,14 @@ A single separated-convexity principle (`separated_convex_sum_le`) together with
 | Upper $(\varphi/n,\; n/\psi)$ | $t - \ln(2 - e^{-t})$ | $(q^k + 1)\dfrac{n^k/\psi_k(n)}{P_r^k/\psi_k(P_r)} \le 1 + q^k\dfrac{J_k(n)/n^k}{J_k(P_r)/P_r^k}$ | $3n^2 \le \sigma_1(n + 2\varphi)$, $6n^2 \le \sigma_1(n + 6\varphi)$, $12n^2 \le \sigma_1(n + 15\varphi)$ |
 | Upper $(\psi_k/n^k,\; \psi_{2k}/n^{2k})$ | $\ln(1 + (e^t - 1)^2)$ | $q^k\dfrac{\psi_{2k}(n)/n^{2k}}{\psi_{2k}(P_r)/P_r^{2k}} \le (q^k - 1) + \dfrac{\psi_k(n)/n^k}{\psi_k(P_r)/P_r^k}$ | Arbitrary $k \ge 1$ |
 
+## Visualizations
+
+![sigma_1(n)/n against phi(n)/n for n <= 5000 with primorial facets 4 = 6x + y and 24 = 45x + 5y](figures/hull-phi-sigma.svg)
+*$\sigma_1(n)/n$ against $\varphi(n)/n$ for $n \le 5000$. Every point lies on or above both primorial facet lines $4n \le 6\varphi(n) + \sigma_1(n)$ (tight at $P_2 = 6$) and $24n \le 45\varphi(n) + 5\sigma_1(n)$ (tight at $P_3 = 30$).*
+
+![phi(n)/n against arithmetic logarithmic derivative n'/n for n <= 5000 with facet 11 = 6x + 18y](figures/hull-deriv-phi.svg)
+*Second plane: $\varphi(n)/n$ against $n'/n$ for $n \le 5000$. Every point lies on or above the sharp primorial facet $11n \le 6n' + 18\varphi(n)$.*
+
 ## Modules
 
 - [`PrimorialConvexHulls/EulerAndUnitary.lean`](PrimorialConvexHulls/EulerAndUnitary.lean) — Master Euler-product hull (`primorial_convex_hull_euler_prod`), linear $(\varphi, \psi, \sigma_1)$, quadratic $(\varphi\sigma_1, \sigma_2)$, and unitary $(\varphi^*, \sigma^*)$ hulls.
