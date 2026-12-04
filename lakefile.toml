@@ -1,0 +1,10 @@
+name = "primorial_convex_hulls"
+defaultTargets = ["PrimorialConvexHulls"]
+
+[[lean_lib]]
+name = "PrimorialConvexHulls"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
